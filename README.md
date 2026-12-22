@@ -1,15 +1,27 @@
-# Yousvv Restaurant
+# Nile & Nile
 
-A lightweight, dependency-free restaurant frontend for Yousvv Restaurant in Sheikh Zayed City, Giza.
+A premium, dependency-free Egyptian restaurant experience for Sheikh Zayed City, Giza.
 
-## Run
+## Run locally
 
-Open `index.html` directly in a browser. No install, backend, database, API key, or build step is required.
+From this folder, run:
 
-The site includes responsive navigation, menu filtering, cart interactions, demo checkout feedback, reservations, delivery information, gallery, offers, events, and contact details.
+```powershell
+py -m http.server 4173
+```
 
-Images are loaded from Unsplash at runtime with a fallback image handler for failed loads.
+Then open `http://localhost:4173`.
 
-🌐 Live Website
+## Included
 
-[🚀 View Live Website](https://yousef-hasanin.github.io/yousef-Restraunt/)
+- Responsive editorial restaurant website
+- Menu categories and live filtering
+- Add-to-bag ordering flow with checkout confirmation
+- Reservation request modal
+- Search suggestions across dishes and experiences
+- 250-entry centralized image catalog in `app.js`
+- Gallery, events, reviews, newsletter and location sections
+- Mobile navigation and floating WhatsApp contact
+- Semantic HTML, accessible labels, keyboard-friendly controls and responsive CSS
+
+The app intentionally uses a zero-dependency static architecture because Node/npm are not installed in the current environment. The image catalog is ready to be moved into a Next.js image/content layer when a JavaScript toolchain is available.
